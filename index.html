@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Baza wiedzy o mięśniach - 45 pytań (4 odpowiedzi)</title>
+<style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f0f2f5; padding: 20px; color: #333; line-height: 1.6; }
+    h1 { text-align: center; color: #2c3e50; margin-bottom: 5px; }
+    .subtitle { text-align: center; color: #7f8c8d; margin-bottom: 30px; font-size: 1.1em; }
+    .container { max-width: 850px; margin: 0 auto; }
+    .q { background: #fff; padding: 25px; border-radius: 10px; margin-bottom: 25px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+    .q p { font-weight: bold; font-size: 1.1em; margin-top: 0; margin-bottom: 15px; color: #2c3e50; }
+    
+    .o { display: flex; flex-direction: column; gap: 10px; }
+    .o input { display: none; }
+    .o label { padding: 12px 15px; background: #f8f9fa; border: 2px solid #e9ecef; border-radius: 6px; cursor: pointer; transition: all 0.2s ease; margin: 0; }
+    .o label:hover { background: #e2e6ea; }
+    
+    /* Logika CSS reagująca na wybór (bez JS) */
+    .o:has(input.c:checked) input.c + label { background: #d4edda; border-color: #28a745; font-weight: bold; color: #155724; }
+    .o:has(input.w:checked) input.w:checked + label { background: #f8d7da; border-color: #dc3545; color: #721c24; text-decoration: line-through; }
+    .o:has(input.w:checked) input.c + label { background: #e2f0d9; border-color: #28a745; border-style: dashed; }
+    
+    /* Blokowanie ponownego klikania po wyborze */
+    .o:has(input:checked) label { pointer-events: none; }
+    
+    .fc, .fw { display: none; margin-top: 15px; padding: 15px; border-radius: 6px; font-size: 0.95em; }
+    .o:has(input.c:checked) .fc { display: block; background: #d4edda; border-left: 5px solid #28a745; color: #155724; }
+    .o:has(input.w:checked) .fw { display: block; background: #f8d7da; border-left: 5px solid #dc3545; color: #721c24; }
+    
+    .info { margin-top: 8px; font-style: italic; color: #495057; display: block; }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Interaktywny Test Wiedzy o Mięśniach</h1>
+    <div class="subtitle">Wersja rozbudowana: 45 pytań z 4 opcjami odpowiedzi (A, B, C, D)</div>
+
+    <div class="q"><p>1. Według jakich reguł odbywa się każdy ruch ciała człowieka?</p><div class="o">
+        <input type="radio" name="q1" id="q1a" class="c"><label for="q1a">A) Według reguł mechaniki</label>
+        <input type="radio" name="q1" id="q1b" class="w"><label for="q1b">B) Według czystych reguł chemii organicznej</label>
+        <input type="radio" name="q1" id="q1c" class="w"><label for="q1c">C) Wyłącznie według zasad termodynamiki procesów rozproszonych</label>
+        <input type="radio" name="q1" id="q1d" class="w"><label for="q1d">D) Według losowych impulsów grawitacyjnych</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Każy ruch ciała odbywa się według reguł mechaniki.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Według reguł mechaniki.</span></div>
+    </div></div>
+
+    <div class="q"><p>2. Ile mięśni posiada w przybliżeniu organizm człowieka?</p><div class="o">
+        <input type="radio" name="q2" id="q2a" class="w"><label for="q2a">A) Dokładnie 200 mięśni</label>
+        <input type="radio" name="q2" id="q2b" class="c"><label for="q2b">B) Ponad 600 mięśni</label>
+        <input type="radio" name="q2" id="q2c" class="w"><label for="q2c">C) Około 450 mięśni</label>
+        <input type="radio" name="q2" id="q2d" class="w"><label for="q2d">D) Ponad 1200 mięśni</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Każdy z ponad 600 mięśni człowieka zaopatrywany jest przez nerwy.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: B) Ponad 600 mięśni.</span></div>
+    </div></div>
+
+    <div class="q"><p>3. Co łączy mięśnie z mózgiem oraz rdzeniem kręgowym w celu przekazywania sygnałów?</p><div class="o">
+        <input type="radio" name="q3" id="q3a" class="w"><label for="q3a">A) Ścięgna i torebki stawowe</label>
+        <input type="radio" name="q3" id="q3b" class="w"><label for="q3b">B) Wyłącznie naczynia krwionośne włosowate</label>
+        <input type="radio" name="q3" id="q3c" class="c"><label for="q3c">C) Połączenia nerwowe</label>
+        <input type="radio" name="q3" id="q3d" class="w"><label for="q3d">D) Płyn mózgowo-rdzeniowy w omięsnej</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Połączenia nerwowe łączą mięśnie z mózgiem i rdzeniem kręgowym i przekazują sygnały kierujące napływem i przepływem energii.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: C) Połączenia nerwowe.</span></div>
+    </div></div>
+
+    <div class="q"><p>4. Z czego złożony jest każdy pojedynczy mięsień?</p><div class="o">
+        <input type="radio" name="q4" id="q4a" class="w"><label for="q4a">A) Z jednorodnej masy kolagenowej</label>
+        <input type="radio" name="q4" id="q4b" class="w"><label for="q4b">B) Z komórek tłuszczowych i płynu surowiczego</label>
+        <input type="radio" name="q4" id="q4c" class="w"><label for="q4c">C) Wyłącznie z kryształków wapnia i fosforu</label>
+        <input type="radio" name="q4" id="q4d" class="c"><label for="q4d">D) Z milionów drobniutkich, precyzyjnie ułożonych włókienek białka</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Każdy mięsień złożony jest z milionów drobniutkich, precyzyjnie ułożonych włókienek białka, które ze sobą współpracują.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: D) Z milionów drobniutkich, precyzyjnie ułożonych włókienek białka.</span></div>
+    </div></div>
+
+    <div class="q"><p>5. Co tworzy podstawową jednostkę motoryczną mięśnia?</p><div class="o">
+        <input type="radio" name="q5" id="q5a" class="c"><label for="q5a">A) Neuron + włókno mięśniowe</label>
+        <input type="radio" name="q5" id="q5b" class="w"><label for="q5b">B) Aktyna + miozyna</label>
+        <input type="radio" name="q5" id="q5c" class="w"><label for="q5c">C) Brzusiec + ścięgno</label>
+        <input type="radio" name="q5" id="q5d" class="w"><label for="q5d">D) Sarkolemma + sarkoplazma</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Jednostka motoryczna = neuron + włókno mięśniowe.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Neuron + włókno mięśniowe.</span></div>
+    </div></div>
+
+    <div class="q"><p>6. Czym pod względem funkcjonalnym jest jednostka motoryczna?</p><div class="o">
+        <input type="radio" name="q6" id="q6a" class="w"><label for="q6a">A) Największym pęczkiem włókien zawiadującym ruchem biernym</label>
+        <input type="radio" name="q6" id="q6b" class="c"><label for="q6b">B) Najmniejszą częścią mięśnia, która może się kurczyć niezależnie od pozostałych części</label>
+        <input type="radio" name="q6" id="q6c" class="w"><label for="q6c">C) Elementem łączącym kość z omięsną</label>
+        <input type="radio" name="q6" id="q6d" class="w"><label for="q6d">D) Komórką odpowiedzialną za magazynowanie kwasu mlekowego</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Jest to najmniejsza część mięśnia, która może się kurczyć niezależnie od pozostałych części.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: B) Najmniejszą częścią mięśnia...</span></div>
+    </div></div>
+
+    <div class="q"><p>7. Która z wymienionych NIE jest podstawową funkcją mięśni opisaną w materiale?</p><div class="o">
+        <input type="radio" name="q7" id="q7a" class="w"><label for="q7a">A) Umożliwianie motoryki i przepływu płynów ciała</label>
+        <input type="radio" name="q7" id="q7b" class="w"><label for="q7b">B) Regulacja ilości płynów w organizmie i warunkowanie prawidłowej postawy</label>
+        <input type="radio" name="q7" id="q7c" class="c"><label for="q7c">C) Produkcja mioglobiny w celu magazynowania hemoglobiny w kościach</label>
+        <input type="radio" name="q7" id="q7d" class="w"><label for="q7d">D) Wytwarzanie ciepła w organizmie (termogeneza)</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Główne funkcje to motoryka, przepływ płynów, regulacja płynów, postawa i termogeneza. Mięśnie nie produkują hemoglobiny do kości.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: C) Produkcja mioglobiny...</span></div>
+    </div></div>
+
+    <div class="q"><p>8. Jak nazywa się błona komórkowa okrywająca włókno mięśniowe poprzecznie prążkowane?</p><div class="o">
+        <input type="radio" name="q8" id="q8a" class="c"><label for="q8a">A) Sarkolemma</label>
+        <input type="radio" name="q8" id="q8b" class="w"><label for="q8b">B) Namięsna</label>
+        <input type="radio" name="q8" id="q8c" class="w"><label for="q8c">C) Śródmięsna</label>
+        <input type="radio" name="q8" id="q8d" class="w"><label for="q8d">D) Omięsna</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Włókno mięśniowe poprzecznie prążkowane pokryte jest błoną zwaną sarkolemmą.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Sarkolemma.</span></div>
+    </div></div>
+
+    <div class="q"><p>9. Z jakich głównych miofilamentów składają się miofibryle (włókienka kurczliwe)?</p><div class="o">
+        <input type="radio" name="q9" id="q9a" class="w"><label for="q9a">A) Kolagenu i elastyny</label>
+        <input type="radio" name="q9" id="q9b" class="w"><label for="q9b">B) Fibryny i mioglobiny</label>
+        <input type="radio" name="q9" id="q9c" class="w"><label for="q9c">C) Troponiny i hemoglobiny</label>
+        <input type="radio" name="q9" id="q9d" class="c"><label for="q9d">D) Miozyny i aktyny</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Miofibryle składają się z miofilamentów - miozyny i aktyny.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: D) Miozyny i aktyny.</span></div>
+    </div></div>
+
+    <div class="q"><p>10. Gdzie znajdują się jądra komórkowe w tkance mięśniowej poprzecznie prążkowanej szkieletowej?</p><div class="o">
+        <input type="radio" name="q10" id="q10a" class="w"><label for="q10a">A) Dokładnie w centrum komórki</label>
+        <input type="radio" name="q10" id="q10b" class="c"><label for="q10b">B) Położone są obwodowo</label>
+        <input type="radio" name="q10" id="q10c" class="w"><label for="q10c">C) Występują wyłącznie na końcach zwężeń włókna</label>
+        <input type="radio" name="q10" id="q10d" class="w"><label for="q10d">D) Ta tkanka nie posiada jądra (jest bezjądrzasta)</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Tkanka ta zbudowana jest z silnie wydłużonych komórek zawierających wiele położonych obwodowo jąder.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: B) Położone są obwodowo.</span></div>
+    </div></div>
+
+    <div class="q"><p>11. Jaki kształt mają komórki tkanki mięśniowej gładkiej?</p><div class="o">
+        <input type="radio" name="q11" id="q11a" class="c"><label for="q11a">A) Wrzecionowaty kształt</label>
+        <input type="radio" name="q11" id="q11b" class="w"><label for="q11b">B) Długi, idealnie walcowaty kształt</label>
+        <input type="radio" name="q11" id="q11c" class="w"><label for="q11c">C) Widlasto rozgałęziony kształt</label>
+        <input type="radio" name="q11" id="q11d" class="w"><label for="q11d">D) Płaski, wieloboczny kształt</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Tkanka mięśniowa gładka składa się z komórek o wrzecionowatym kształcie.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Wrzecionowaty kształt.</span></div>
+    </div></div>
+
+    <div class="q"><p>12. Ile jąder komórkowych i jak rozmieszczonych posiada miocyt gładki?</p><div class="o">
+        <input type="radio" name="q12" id="q12a" class="w"><label for="q12a">A) Wiele jąder położonych obwodowo</label>
+        <input type="radio" name="q12" id="q12b" class="w"><label for="q12b">B) Od kilku do kilkuset jąder ułożonych centralnie</label>
+        <input type="radio" name="q12" id="q12c" class="c"><label for="q12c">C) Jedno centralnie położone jądro komórkowe</label>
+        <input type="radio" name="q12" id="q12d" class="w"><label for="q12d">D) Dokładnie dwa jądra położone na krańcach komórki</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Składa się z wrzecionowatych komórek zawierających jedno centralnie położone jądro.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: C) Jedno centralnie położone jądro komórkowe.</span></div>
+    </div></div>
+
+    <div class="q"><p>13. Gdzie w organizmie NIE występuje tkanka mięśniowa gładka?</p><div class="o">
+        <input type="radio" name="q13" id="q13a" class="c"><label for="q13a">A) W mięśniach szkieletowych kończyn dolnych i górnych</label>
+        <input type="radio" name="q13" id="q13b" class="w"><label for="q13b">B) W ścianie naczyń krwionośnych i chłonnych</label>
+        <input type="radio" name="q13" id="q13c" class="w"><label for="q13c">C) W ścianie przewodu pokarmowego</label>
+        <input type="radio" name="q13" id="q13d" class="w"><label for="q13d">D) W narządach moczowo-płciowych oraz w skórze</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">W mięśniach szkieletowych występuje tkanka poprzecznie prążkowana szkieletowa, a gładka buduje ściany narządów wewnętrznych i naczyń.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) W mięśniach szkieletowych...</span></div>
+    </div></div>
+
+    <div class="q"><p>14. Co wywołuje skurcz mięśni gładkich?</p><div class="o">
+        <input type="radio" name="q14" id="q14a" class="w"><label for="q14a">A) Wyłącznie impulsy nerwowe zależne od naszej woli</label>
+        <input type="radio" name="q14" id="q14b" class="c"><label for="q14b">B) Pobudzenie nerwowe, substancje chemiczne, rozciąganie lub automatyzm mięśnia</label>
+        <input type="radio" name="q14" id="q14c" class="w"><label for="q14c">C) Wyłącznie nagłe wahania temperatury tkanki podskórnej</label>
+        <input type="radio" name="q14" id="q14d" class="w"><label for="q14d">D) Impulsy z płytek ruchowych układu somatycznego</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Skurcz mięśni gładkich wywołują: pobudzenie nerwowe, substancje chemiczne, rozciąganie czy skurcz spontaniczny wywołany automatyzmem.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: B) Pobudzenie nerwowe, substancje chemiczne...</span></div>
+    </div></div>
+
+    <div class="q"><p>15. Z jakich głównych części anatomicznych składa się mięsień poprzecznie prążkowany?</p><div class="o">
+        <input type="radio" name="q15" id="q15a" class="c"><label for="q15a">A) Z części kurczliwej (brzuśca) oraz części mocującej (ścięgna lub rozcięgna)</label>
+        <input type="radio" name="q15" id="q15b" class="w"><label for="q15b">B) Z płytki ruchowej oraz wrzecionka mięśniowego czuciowego</label>
+        <input type="radio" name="q15" id="q15c" class="w"><label for="q15c">C) Z powięzi powierzchownej oraz kaletki maziowej</label>
+        <input type="radio" name="q15" id="q15d" class="w"><label for="q15d">D) Wyłącznie ze śródmięsnej i namięsnej</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Składa się z części kurczliwej (czynnej - brzuśca) oraz części mocującej (biernej - ścięgna lub rozcięgna).</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Z części kurczliwej...</span></div>
+    </div></div>
+
+    <div class="q"><p>16. Czym charakteryzuje się brzusiec mięśnia?</p><div class="o">
+        <input type="radio" name="q16" id="q16a" class="w"><label for="q16a">A) Jest bierną warstwą łącznotkankową ustalającą kierunek</label>
+        <input type="radio" name="q16" id="q16b" class="w"><label for="q16b">B) Jest zbudowany z włókien ścięgnistych, mocujących mięsień</label>
+        <input type="radio" name="q16" id="q16c" class="w"><label for="q16c">C) To neurolemma zlokalizowana w centrum komórki mięśniowej</label>
+        <input type="radio" name="q16" id="q16d" class="c"><label for="q16d">D) Jest czynną częścią mięśnia, zbudowaną z włókien mięśniowych stanowiących jego miąższ</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Brzusiec jest czynną częścią mięśnia i jest zbudowany z włókien mięśniowych, stanowiących jego miąższ.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: D) Jest czynną częścią mięśnia...</span></div>
+    </div></div>
+
+    <div class="q"><p>17. Które włókna mięśniowe wolniej się kurczą, trudniej męczą i są predysponowane do długotrwałych wysiłków?</p><div class="o">
+        <input type="radio" name="q17" id="q17a" class="c"><label for="q17a">A) Włókna czerwone</label>
+        <input type="radio" name="q17" id="q17b" class="w"><label for="q17b">B) Włókna białe</label>
+        <input type="radio" name="q17" id="q17c" class="w"><label for="q17c">C) Włókna gładkie wrzecionowate</label>
+        <input type="radio" name="q17" id="q17d" class="w"><label for="q17d">D) Włókna widlasto rozgałęzione</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Włókna czerwone wolniej się kurczą, rzadziej męczą i są predysponowane do długotrwałych wysiłków.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Włókna czerwone.</span></div>
+    </div></div>
+
+    <div class="q"><p>18. Dlaczego włókna czerwone posiadają swoją barwę i wysoką wytrzymałość?</p><div class="o">
+        <input type="radio" name="q18" id="q18a" class="w"><label for="q18a">A) Zawierają dużą ilość glikogenu i mniej miofibryli</label>
+        <input type="radio" name="q18" id="q18b" class="c"><label for="q18b">B) Zawierają dużo mioglobiny i więcej mitochondriów</label>
+        <input type="radio" name="q18" id="q18c" class="w"><label for="q18c">C) Posiadają grubszą warstwę śródmięsnej o zabarwieniu żółtawym</label>
+        <input type="radio" name="q18" id="q18d" class="w"><label for="q18d">D) Wynika to z ułożenia jąder w części centralnej</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Włókna czerwone zawierają dużo mioglobiny i więcej mitochondriów.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: B) Zawierają dużo mioglobiny i więcej mitochondriów.</span></div>
+    </div></div>
+
+    <div class="q"><p>19. Jakie są cechy charakterystyczne włókien białych?</p><div class="o">
+        <input type="radio" name="q19" id="q19a" class="w"><label for="q19a">A) Zawierają więcej mioglobiny i wolno się kurczą</label>
+        <input type="radio" name="q19" id="q19b" class="w"><label for="q19b">B) Posiadają jądra komórkowe wyłącznie w centrum i nie ulegają zmęczeniu</label>
+        <input type="radio" name="q19" id="q19c" class="c"><label for="q19c">C) Zawierają mniej mioglobiny, więcej miofibryli, szybciej się kurczą, ale też wcześniej męczą</label>
+        <input type="radio" name="q19" id="q19d" class="w"><label for="q19d">D) Są podstawowym budulcem tkanki mięśniowej sercowej</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Włókna białe zawierają mniej mioglobiny, więcej miofibryli. Szybciej się kurczą, ale wcześniej też męczą się.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: C) Zawierają mniej mioglobiny...</span></div>
+    </div></div>
+
+    <div class="q"><p>20. Jak nazywają się dwa rodzaje przyczepów mięśni poprzecznie prążkowanych?</p><div class="o">
+        <input type="radio" name="q20" id="q20a" class="c"><label for="q20a">A) Początkowy (punkt ustabilizowany) i końcowy (punkt ruchomy)</label>
+        <input type="radio" name="q20" id="q20b" class="w"><label for="q20b">B) Powierzchniowy (skórny) i głęboki (szkieletowy)</label>
+        <input type="radio" name="q20" id="q20c" class="w"><label for="q20c">C) Izotoniczny i izometryczny</label>
+        <input type="radio" name="q20" id="q20d" class="w"><label for="q20d">D) Synergistyczny i antagonistyczny</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Wyróżnia się przyczep początkowy (w punkcie bardziej ustabilizowanym) oraz końcowy (w punkcie bardziej ruchomym).</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Początkowy i końcowy...</span></div>
+    </div></div>
+
+    <div class="q"><p>21. Jak nazywa się zakończenie nerwów ruchowych w mięśniu szkieletowym?</p><div class="o">
+        <input type="radio" name="q21" id="q21a" class="w"><label for="q21a">A) Wrzecionko mięśniowe</label>
+        <input type="radio" name="q21" id="q21b" class="c"><label for="q21b">B) Płytka ruchowa</label>
+        <input type="radio" name="q21" id="q21c" class="w"><label for="q21c">C) Namiesna łącznotkankowa</label>
+        <input type="radio" name="q21" id="q21d" class="w"><label for="q21d">D) Autonomiczny troczek nerwowy</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Zakończenie nerwów ruchowych nosi nazwę płytki ruchowej.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: B) Płytka ruchowa.</span></div>
+    </div></div>
+
+    <div class="q"><p>22. Jak nazywa się zakończenie nerwu czuciowego w tkance mięśniowej?</p><div class="o">
+        <input type="radio" name="q22" id="q22a" class="c"><label for="q22a">A) Wrzecionko mięśniowe</label>
+        <input type="radio" name="q22" id="q22b" class="w"><label for="q22b">B) Płytka ruchowa</label>
+        <input type="radio" name="q22" id="q22c" class="w"><label for="q22c">C) Kaletka maziowa czuciowa</label>
+        <input type="radio" name="q22" id="q22d" class="w"><label for="q22d">D) Sarkolemma aferentna</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Zakończenie nerwu czuciowego nosi nazwę wrzecionka mięśniowego.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Wrzecionko mięśniowe.</span></div>
+    </div></div>
+
+    <div class="q"><p>23. Od czego zależy gęstość unerwienia (liczba neuronów przypadająca na liczbę włókien)?</p><div class="o">
+        <input type="radio" name="q23" id="q23a" class="w"><label for="q23a">A) Wyłącznie od masy całego ciała i wieku osobnika</label>
+        <input type="radio" name="q23" id="q23b" class="w"><label for="q23b">B) Od grubości omięsnej i ilości zgromadzonego glikogenu</label>
+        <input type="radio" name="q23" id="q23c" class="w"><label for="q23c">C) Od tego, czy brzusiec składa się wyłącznie z włókien białych</label>
+        <input type="radio" name="q23" id="q23d" class="c"><label for="q23d">D) Od pracy mięśnia – im bardziej precyzyjna i długotrwała, tym większa liczba neuronów</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Liczba neuronów przypadająca na liczbę włókien zależy od pracy mięśnia. Mięsień pracujący precyzyjnie jest unerwiony przez większą liczbę neuronów.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: D) Od pracy mięśnia...</span></div>
+    </div></div>
+
+    <div class="q"><p>24. Które mięśnie są bardzo licznie unerwione (na jeden neuron przypada mało włókien)?</p><div class="o">
+        <input type="radio" name="q24" id="q24a" class="c"><label for="q24a">A) Mięśnie okoruchowe i mięśnie palców</label>
+        <input type="radio" name="q24" id="q24b" class="w"><label for="q24b">B) Mięśnie grzbietowe</label>
+        <input type="radio" name="q24" id="q24c" class="w"><label for="q24c">C) Mięśnie płaskie brzucha</label>
+        <input type="radio" name="q24" id="q24d" class="w"><label for="q24d">D) Wszystkie mięśnie gładkie przewodu pokarmowego</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Mięśnie okoruchowe i palców są licznie unerwione (mało włókien na jeden neuron), zapewniając wielką precyzję.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Mięśnie okoruchowe i mięśnie palców.</span></div>
+    </div></div>
+
+    <div class="q"><p>25. Czym charakteryzuje się skurcz izotoniczny?</p><div class="o">
+        <input type="radio" name="q25" id="q25a" class="w"><label for="q25a">A) Wzrasta wyłącznie napięcie mięśniowe, a długość pozostaje bez zmian</label>
+        <input type="radio" name="q25" id="q25b" class="c"><label for="q25b">B) Jeden przyczep zbliża się do drugiego, mięsień ulega skróceniu i efektem jest ruch</label>
+        <input type="radio" name="q25" id="q25c" class="w"><label for="q25c">C) Dochodzi do wydłużenia brzuśca bez zaangażowania aktyny</label>
+        <input type="radio" name="q25" id="q25d" class="w"><label for="q25d">D) Jest to automatyczny skurcz spoczynkowy utrzymujący postawę</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">W skurczu izotonicznym jeden przyczep mięśniowy zbliża się do drugiego, mięsień ulega skróceniu i efektem tego jest ruch.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: B) Jeden przyczep zbliża się do drugiego...</span></div>
+    </div></div>
+
+    <div class="q"><p>26. Czym charakteryzuje się skurcz izometryczny i gdzie jest szeroko wykorzystywany?</p><div class="o">
+        <input type="radio" name="q26" id="q26a" class="w"><label for="q26a">A) Mięsień gwałtownie ulega skróceniu; wykorzystuje się go w biegach sprinterskich</label>
+        <input type="radio" name="q26" id="q26b" class="w"><label for="q26b">B) Następuje spadek napięcia i wydłużenie ścięgna; stosowany w chirurgii</label>
+        <input type="radio" name="q26" id="q26c" class="c"><label for="q26c">C) Wzrasta napięcie mięśniowe, długość nie ulega zmianie; szeroko wykorzystywany w rehabilitacji</label>
+        <input type="radio" name="q26" id="q26d" class="w"><label for="q26d">D) Polega na skurczu widlastych rozgałęzień; stosowany w kardiologii</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">W skurczu izometrycznym wzrasta napięcie mięśniowe, długość nie ulega zmianie. Jest szeroko wykorzystywany w rehabilitacji.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: C) Wzrasta napięcie mięśniowe...</span></div>
+    </div></div>
+
+    <div class="q"><p>27. Do czego służy spoczynkowe napięcie mięśniowe?</p><div class="o">
+        <input type="radio" name="q27" id="q27a" class="c"><label for="q27a">A) Służy do utrzymania ciała i stawów w określonym położeniu (jest to praca nużąca)</label>
+        <input type="radio" name="q27" id="q27b" class="w"><label for="q27b">B) Służy wyłącznie do dynamicznego i szybkiego wykonywania pracy zewnętrznej</label>
+        <input type="radio" name="q27" id="q27c" class="w"><label for="q27c">C) Odpowiada za regulację temperatury podczas snu</label>
+        <input type="radio" name="q27" id="q27d" class="w"><label for="q27d">D) Zapobiega powstawaniu stężenia pośmiertnego za życia</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Napięcie spoczynkowe służy do utrzymania ciała, stawów w określonym położeniu, praca dla mięśnia nużąca.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Służy do utrzymania ciała i stawów...</span></div>
+    </div></div>
+
+    <div class="q"><p>28. Czym jest sprężystość mięśnia?</p><div class="o">
+        <input type="radio" name="q28" id="q28a" class="w"><label for="q28a">A) Zdolnością do generowania skurczu bez udziału neuronów ruchowych</label>
+        <input type="radio" name="q28" id="q28b" class="c"><label for="q28b">B) Zdolnością powrotu mięśnia po rozciągnięciu do pozycji wyjściowej</label>
+        <input type="radio" name="q28" id="q28c" class="w"><label for="q28c">C) Zmianą metabolizmu komórkowego pod wpływem substancji chemicznych</label>
+        <input type="radio" name="q28" id="q28d" class="w"><label for="q28d">D) Siłą, z jaką ścięgno ciągnie przyczep ruchomy</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Sprężystość to zdolność powrotu mięśnia po rozciągnięciu do pozycji wyjściowej.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: B) Zdolnością powrotu mięśnia po rozciągnięciu do pozycji wyjściowej.</span></div>
+    </div></div>
+
+    <div class="q"><p>29. Co wywołuje stężenie pośmiertne, kiedy się pojawia i jak postępuje?</p><div class="o">
+        <input type="radio" name="q29" id="q29a" class="w"><label for="q29a">A) Wywołuje je zanik mioglobiny; pojawia się po 12 godzinach i postępuje od stóp w górę</label>
+        <input type="radio" name="q29" id="q29b" class="w"><label for="q29b">B) Wywołuje je napływ tlenu; pojawia się natychmiast i ustępuje po 3 godzinach</label>
+        <input type="radio" name="q29" id="q29c" class="w"><label for="q29c">C) Wywołuje je rozpad aktyny; pojawia się po tygodniu w całym ciele jednocześnie</label>
+        <input type="radio" name="q29" id="q29d" class="c"><label for="q29d">D) Pojawia się na skutek wydzielania kwasu mlekowego po 3 godzinach, następuje od głowy w dół ciała i ustępuje po ok. 3 dniach</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Stężenie pośmiertne pojawia się na skutek wydzielania kwasu mlekowego, pojawia się po 3 godzinach, następuje od głowy w dół ciała, ustępuje po ok. 3 dniach.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: D) Pojawia się na skutek wydzielania kwasu mlekowego...</span></div>
+    </div></div>
+
+    <div class="q"><p>30. Czym różni się pobudliwość od pobudzenia w komórkach mięśniowych?</p><div class="o">
+        <input type="radio" name="q30" id="q30a" class="c"><label for="q30a">A) Pobudliwość to zdolność reagowania na bodźce, a pobudzenie to zmiana metabolizmu pod ich wpływem</label>
+        <input type="radio" name="q30" id="q30b" class="w"><label for="q30b">B) Pobudliwość dotyczy wyłącznie ścięgien, a pobudzenie dotyczy brzuśca</label>
+        <input type="radio" name="q30" id="q30c" class="w"><label for="q30c">C) Pobudliwość to cecha komórek gładkich, a pobudzenie to cecha włókien poprzecznie prążkowanych</label>
+        <input type="radio" name="q30" id="q30d" class="w"><label for="q30d">D) Są to synonimy oznaczające dokładnie ten sam proces mechaniczny</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Pobudliwość – zdolność reagowania na bodźce. Pobudzenie – zmiana metabolizmu komórkowego pod wpływem bodźców.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Pobudliwość to zdolność reagowania...</span></div>
+    </div></div>
+
+    <div class="q"><p>31. Czym jest powięź (fascia) w układzie mięśniowym?</p><div class="o">
+        <input type="radio" name="q31" id="q31a" class="w"><label for="q31a">A) Częścią aktywną brzuśca ułatwiającą skurcz izotoniczny</label>
+        <input type="radio" name="q31" id="q31b" class="c"><label for="q31b">B) Błoną łącznotkankową otaczającą najczęściej grupę mięśni o podobnej czynności; ustala ich przebieg</label>
+        <input type="radio" name="q31" id="q31c" class="w"><label for="q31c">C) Podwójną warstwą maziową, która chroni ścięgno przed tarciem o kość</label>
+        <input type="radio" name="q31" id="q31d" class="w"><label for="q31d">D) Zakończeniem nerwu czuciowego wewnątrz namięsnej</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Powięź to błona łączno-tkankowa otaczająca rzadko 1 mięsień, najczęściej grupę mięśni o podobnej czynności; ustala przebieg mięśni.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: B) Błoną łącznotkankową...</span></div>
+    </div></div>
+
+    <div class="q"><p>32. Jakie dwie warstwy wyróżnia się w budowie pochewek ścięgien?</p><div class="o">
+        <input type="radio" name="q32" id="q32a" class="w"><label for="q32a">A) Powierzchowną izotoniczną i głęboką izometryczną</label>
+        <input type="radio" name="q32" id="q32b" class="w"><label for="q32b">B) Zewnętrzną omięsną i wewnętrzną namięsną</label>
+        <input type="radio" name="q32" id="q32c" class="c"><label for="q32c">C) Wewnętrzną włóknisto-maziową oraz zewnętrzną włóknistą</label>
+        <input type="radio" name="q32" id="q32d" class="w"><label for="q32d">D) Białkową (aktynową) i tłuszczową (lipidową)</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Pochewki ścięgien mają 2 warstwy – wewnętrzną włóknisto-maziową oraz zewnętrzną włóknistą; otaczają ścięgna narażone na tarcie.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: C) Wewnętrzną włóknisto-maziową...</span></div>
+    </div></div>
+
+    <div class="q"><p>33. Jaka jest główna rola kaletek maziowych zlokalizowanych przy mięśniach?</p><div class="o">
+        <input type="radio" name="q33" id="q33a" class="c"><label for="q33a">A) Zabezpieczają przed tarciem</label>
+        <input type="radio" name="q33" id="q33b" class="w"><label for="q33b">B) Zmieniają kierunek przebiegu ścięgien</label>
+        <input type="radio" name="q33" id="q33c" class="w"><label for="q33c">C) Odpowiadają za unerwienie czuciowe brzuśca</label>
+        <input type="radio" name="q33" id="q33d" class="w"><label for="q33d">D) Magazynują kwas mlekowy w czasie skurczu</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Kaletki maziowe zabezpieczają przed tarciem.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Zabezpieczają przed tarciem.</span></div>
+    </div></div>
+
+    <div class="q"><p>34. Jakie narządy pomocnicze mięśni (np. rzepka) odpowiadają za zmianę kierunku przebiegu ścięgien?</p><div class="o">
+        <input type="radio" name="q34" id="q34a" class="w"><label for="q34a">A) Powięzie i troczki boczne</label>
+        <input type="radio" name="q34" id="q34b" class="c"><label for="q34b">B) Bloczki i trzeszczki</label>
+        <input type="radio" name="q34" id="q34c" class="w"><label for="q34c">C) Pochewki ścięgniste dwuwarstwowe</label>
+        <input type="radio" name="q34" id="q34d" class="w"><label for="q34d">D) Kaletki maziowe wewnętrzne</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Bloczki i trzeszczki (np. rzepka, elementy na ręce czy stopie) zmieniają kierunek przebiegu ścięgien.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: B) Bloczki i trzeszczki.</span></div>
+    </div></div>
+
+    <div class="q"><p>35. Od jakich czynników zależy całkowita siła mięśnia?</p><div class="o">
+        <input type="radio" name="q35" id="q35a" class="w"><label for="q35a">A) Od liczby jąder komórkowych oraz grubości powięzi zewnętrznej</label>
+        <input type="radio" name="q35" id="q35b" class="w"><label for="q35b">B) Od ilości nagromadzonego kwasu mlekowego oraz spoczynkowego tętna</label>
+        <input type="radio" name="q35" id="q35c" class="w"><label for="q35c">C) Wyłącznie od długości ścięgien mocujących mięsień do szkieletu</label>
+        <input type="radio" name="q35" id="q35d" class="c"><label for="q35d">D) Od grubości włókien, przekroju fizjologicznego, rozciągliwości mięśnia oraz kąta przejścia we włókno ścięgniste</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Siła mięśnia zależy od: grubości włókien, przekroju fizjologicznego, rozciągliwości mięśnia i kąta przejścia włókna mięśniowego we włókno ścięgniste.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: D) Od grubości włókien, przekroju fizjologicznego...</span></div>
+    </div></div>
+
+    <div class="q"><p>36. Czym jest przekrój fizjologiczny mięśnia?</p><div class="o">
+        <input type="radio" name="q36" id="q36a" class="c"><label for="q36a">A) Sumą przekrojów przeprowadzonych prostopadle do wszystkich włóknien mięśniowych</label>
+        <input type="radio" name="q36" id="q36b" class="w"><label for="q36b">B) Przekrojem przeprowadzonym prostopadle do długiej osi mięśnia w miejscu jego największego obwodu</label>
+        <input type="radio" name="q36" id="q36c" class="w"><label for="q36c">C) Przekrojem przez pochewkę ścięgna w stanie maksymalnego rozciągnięcia</label>
+        <input type="radio" name="q36" id="q36d" class="w"><label for="q36d">D) Pomiarem grubości sarkolemmy w jednostce motorycznej</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Przekrój fizjologiczny obejmuje wszystkie włókna mięśniowe; to suma przekrojów przeprowadzonych prostopadle do wszystkich włókien.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Sumą przekrojów...</span></div>
+    </div></div>
+
+    <div class="q"><p>37. Jak dzielimy mięśnie ze względu na położenie i jaka jest rola grupy powierzchniowej?</p><div class="o">
+        <input type="radio" name="q37" id="q37a" class="w"><label for="q37a">A) Na długie i krótkie; powierzchniowe odpowiadają za duży zakres ruchu kończyn</label>
+        <input type="radio" name="q37" id="q37b" class="c"><label for="q37b">B) Na powierzchniowe i głębokie; powierzchniowe leżą pod tkanką skórną, działają na skórę i wyrażają emocje</label>
+        <input type="radio" name="q37" id="q37c" class="w"><label for="q37c">C) Na synergistyczne i antagonistyczne; powierzchniowe chronią naczynia głębokie</label>
+        <input type="radio" name="q37" id="q37d" class="w"><label for="q37d">D) Na gładkie i poprzecznie prążkowane; powierzchniowe są zależne od naszej woli</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Podział ze względu na położenie: powierzchniowe (leżą pod tkanką skórną, działają na skórę, wyrażają emocje) oraz głębokie (szkieletowe).</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: B) Na powierzchniowe i głębokie...</span></div>
+    </div></div>
+
+    <div class="q"><p>38. Które mięśnie ze względu na kształt tworzą ściany i pełnią dodatkowo funkcję ochronną narządów (np. mięśnie brzucha)?</p><div class="o">
+        <input type="radio" name="q38" id="q38a" class="w"><label for="q38a">A) Mięśnie długie wrzecionowate</label>
+        <input type="radio" name="q38" id="q38b" class="w"><label for="q38b">B) Mięśnie krótkie pierzaste</label>
+        <input type="radio" name="q38" id="q38c" class="c"><label for="q38c">C) Mięśnie płaskie</label>
+        <input type="radio" name="q38" id="q38d" class="w"><label for="q38d">D) Mięśnie dwubrzuścowe</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Mięśnie płaskie tworzą ściany, pełniąc funkcję ochronną – np. mięśnie brzucha.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: C) Mięśnie płaskie.</span></div>
+    </div></div>
+
+    <div class="q"><p>39. Jak układają się włókna względem ścięgna w mięśniu pierzastym?</p><div class="o">
+        <input type="radio" name="q39" id="q39a" class="c"><label for="q39a">A) Dochodzą skośnie z obu stron do mięśnia/ścięgna (Są to najczęściej mięśnie krótkie)</label>
+        <input type="radio" name="q39" id="q39b" class="w"><label for="q39b">B) Dochodzą do ścięgna skośnie tylko z jednej strony</label>
+        <input type="radio" name="q39" id="q39c" class="w"><label for="q39c">C) Są ułożone idealnie równolegle do długiej osi ścięgna</label>
+        <input type="radio" name="q39" id="q39d" class="w"><label for="q39d">D) Przechodzą bezpośrednio w płaskie rozcięgno na szyi</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">W mięśniu pierzastym włókna dochodzą skośnie z obu stron do mięśnia, są to zazwyczaj mięśnie krótkie.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Dochodzą skośnie z obu stron...</span></div>
+    </div></div>
+
+    <div class="q"><p>40. Jak nazywamy mięśnie wykonujące przeciwstawną czynność (np. zginacze vs prostowniki)?</p><div class="o">
+        <input type="radio" name="q40" id="q40a" class="w"><label for="q40a">A) Mięśnie synergistyczne</label>
+        <input type="radio" name="q40" id="q40b" class="c"><label for="q40b">B) Mięśnie antagonistyczne</label>
+        <input type="radio" name="q40" id="q40c" class="w"><label for="q40c">C) Mięśnie dwubrzuścowe powierzchniowe</label>
+        <input type="radio" name="q40" id="q40d" class="w"><label for="q40d">D) Mięśnie walcowate połączone</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Mięśnie wykonujące przeciwstawną czynność nazywamy antagonistycznymi (np. zginacze/przywodziciele i prostowniki/odwodziciele).</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: B) Mięśnie antagonistyczne.</span></div>
+    </div></div>
+
+    <div class="q"><p>41. Ile naczyń krwionośnych włosowatych znajduje się średnio w 1 mm³ mięśnia?</p><div class="o">
+        <input type="radio" name="q41" id="q41a" class="w"><label for="q41a">A) Około 200 naczyń</label>
+        <input type="radio" name="q41" id="q41b" class="w"><label for="q41b">B) Około 500 naczyń</label>
+        <input type="radio" name="q41" id="q41c" class="w"><label for="q41c">C) Dokładnie 1000 naczyń</label>
+        <input type="radio" name="q41" id="q41d" class="c"><label for="q41d">D) Około 2000 naczyń</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">W 1 mm³ mięśnia znajduje się 2000 naczyń krwionośnych włosowatych.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: D) Około 2000 naczyń.</span></div>
+    </div></div>
+
+    <div class="q"><p>42. Co stanowi podstawową jednostkę strukturalną i budulcową miofibryli?</p><div class="o">
+        <input type="radio" name="q42" id="q42a" class="c"><label for="q42a">A) Sarkomer</label>
+        <input type="radio" name="q42" id="q42b" class="w"><label for="q42b">B) Sarkolemma</label>
+        <input type="radio" name="q42" id="q42c" class="w"><label for="q42c">C) Miocyt gładki</label>
+        <input type="radio" name="q42" id="q42d" class="w"><label for="q42d">D) Śródmięsna</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Podstawową jednostką budulcową miofibryli jest sarkomer, który składa się z włókienek aktynowych i miozynowych.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Sarkomer.</span></div>
+    </div></div>
+
+    <div class="q"><p>43. Zgodnie z jaką zasadą na bodźce reaguje mięsień sercowy?</p><div class="o">
+        <input type="radio" name="q43" id="q43a" class="w"><label for="q43a">A) Zasadą skurczu izometrycznego spoczynkowego</label>
+        <input type="radio" name="q43" id="q43b" class="c"><label for="q43b">B) Zasadą Bowditscha („wszystko albo nic”)</label>
+        <input type="radio" name="q43" id="q43c" class="w"><label for="q43c">C) Zasadą automatyzmu wrzecionowatego</label>
+        <input type="radio" name="q43" id="q43d" class="w"><label for="q43d">D) Zasadą przekroju fizjologicznego</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Mięsień sercowy reaguje na bodźce zgodnie z zasadą Bowditscha: „wszystko albo nic”. Bodziec musi być na tyle silny, by wywołać skurcz całego mięśnia.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: B) Zasadą Bowditscha („wszystko albo nic”).</span></div>
+    </div></div>
+
+    <div class="q"><p>44. Czym strukturalnie różni się mięsień sercowy od mięśnia poprzecznie prążkowanego szkieletowego?</p><div class="o">
+        <input type="radio" name="q44" id="q44a" class="w"><label for="q44a">A) Mięsień sercowy nie ma prążkowania i posiada wrzecionowate komórki</label>
+        <input type="radio" name="q44" id="q44b" class="w"><label for="q44b">B) W tkance sercowej jądra komórkowe leżą wyłącznie na obrzeżach, a włókna są złączone</label>
+        <input type="radio" name="q44" id="q44c" class="c"><label for="q44c">C) W mięśniu sercowym włókna są widlasto rozgałęzione, a jądra (1 lub 2) ułożone są centralnie</label>
+        <input type="radio" name="q44" id="q44d" class="w"><label for="q44d">D) Mięsień sercowy składa się wyłącznie z komórek bezjądrzastych otoczonych omięsną</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Włókna w mięśniu sercowym są widlasto rozgałęzione, zaś jądra ułożone są centralnie (jedno lub dwujądrzaste). W szkieletowym włókna są złączone, a jądra leżą na obrzeżach.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: C) W mięśniu sercowym włókna są widlasto rozgałęzione...</span></div>
+    </div></div>
+
+    <div class="q"><p>45. Co pozwala mięśniowi sercowemu na wykonywanie skurczów niezależnie od naszej woli?</p><div class="o">
+        <input type="radio" name="q45" id="q45a" class="c"><label for="q45a">A) Posiada własne ośrodki bodźcotwórcze i bodźcoprzewodzące</label>
+        <input type="radio" name="q45" id="q45b" class="w"><label for="q45b">B) Liczne płytki ruchowe podłączone pod somatyczny układ nerwowy</label>
+        <input type="radio" name="q45" id="q45c" class="w"><label for="q45c">C) Stałe wysokie wydzielanie kwasu mlekowego do sarkoplazmy</label>
+        <input type="radio" name="q45" id="q45d" class="w"><label for="q45d">D) Obecność trzeszczek i bloczków w ścianie aorty</label>
+        <div class="fc"><strong>Dobrze!</strong><span class="info">Mięsień sercowy posiada własne autonomiczne ośrodki bodźcotwórcze i bodźcoprzewodzące.</span></div>
+        <div class="fw"><strong>Błąd!</strong><span class="info">Prawidłowa odpowiedź: A) Posiada własne ośrodki bodźcotwórcze i bodźcoprzewodzące.</span></div>
+    </div></div>
+
+</div>
+
+</body>
+</html>
